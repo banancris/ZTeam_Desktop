@@ -1,0 +1,1 @@
+Acest director păstrează imaginea panoramică originală furnizată pentru documentarea proiectului.
