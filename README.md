@@ -26,7 +26,7 @@ Proiectul prezintă într-o interfață unificată catalogul de aplicații și j
 
 ## Structura proiectului
 
-Pachetul `ZTeam_Desktop.zip` conține toate materialele proiectului:
+Pachetul complet poate fi descărcat de aici: [ZTeam_Desktop.zip](./ZTeam_Desktop.zip). Arhiva conține toate materialele proiectului:
 
 ```
 ZTeam_Desktop/
