@@ -26,14 +26,16 @@ Proiectul prezintă într-o interfață unificată catalogul de aplicații și j
 
 ## Structura proiectului
 
-Pachetul complet poate fi descărcat de aici: [ZTeam_Desktop.zip](./ZTeam_Desktop.zip). Arhiva conține toate materialele proiectului:
+Pachetul complet poate fi descărcat de aici: [ZTeam_Desktop.zip](./ZTeam_Desktop.zip). Materialele sunt disponibile și separat în repository, în această structură:
 
 ```
-ZTeam_Desktop/
+.
 ├── README.md
+├── ZTeam_Desktop.zip
 ├── design/
 │   ├── capturi/       # 53 de capturi individuale ale ecranelor și fluxurilor
-│   └── original/      # panorama-sursă trimisă pentru documentare
+│   └── original/
+│       └── ZTeam_panorama.png
 └── documentatie/
     └── Cerinte_aplicatie.pdf
 ```
