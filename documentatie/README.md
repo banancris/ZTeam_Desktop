@@ -1,0 +1,1 @@
+Acest director conține documentul PDF cu cerințele aplicației ZTeam Desktop.
