@@ -1,0 +1,1 @@
+Acest director conține cele 53 de capturi separate ale ecranelor și fluxurilor prototipului ZTeam. Capturile sunt exportate din panorama de proiect și grupate după nume.
