@@ -42,10 +42,6 @@ Pachetul complet poate fi descărcat de aici: [ZTeam_Desktop.zip](./ZTeam_Deskto
 
 Capturile sunt exportate din panorama-sursă; pentru textele mici, consultați prototipul Figma. Fișierul editabil .fig nu este inclus.
 
-## Colaborarea prin GitHub
-
-Pentru a contribui, un membru al echipei cu acces la repository poate crea o ramură proprie, poate adăuga schimbările cu un commit și poate deschide un Pull Request către ramura `main`. Înainte de colaborarea privată, proprietarul repository-ului trebuie să adauge colegul ca colaborator în setările GitHub.
-
 ## Tipul materialului
 
 Repository-ul documentează prototipul de interfață și cerințele aplicației. Codul-sursă funcțional al aplicației nu a fost furnizat în acest pachet.
